@@ -122,7 +122,7 @@ This is an example of sampling bias, which is when a sample isn’t representati
 ***
 
 _**Question 3**_
-_**In general, the usefulness of data decreases as time passes. **_
+_**In general, the usefulness of data decreases as time passes.**_
 * **True**
 * False 
 
@@ -248,8 +248,8 @@ Data governance is the process of ensuring the formal management of a company’
 
 ***
 
-Question 5
-A data analyst chooses not to use external data because it represents diverse perspectives. This is an appropriate decision when working with external data.
+_**Question 5**_
+_**A data analyst chooses not to use external data because it represents diverse perspectives. This is an appropriate decision when working with external data.**_
 * True
 * **False**
 
@@ -302,7 +302,7 @@ When writing a query, FROM is used to indicate where the database should look fo
 
 ***
 
-_*Weekly challenge 4*_
+## Weekly challenge 4
 _**Question 1**_
 _**A data analytics team labels its files to indicate their content, creation date, and version number. The team is using what data organization tool?**_
 * File-naming verifications
