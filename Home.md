@@ -299,3 +299,92 @@ _**When writing a query, what term is used to indicate where the database should
 
 Correct
 When writing a query, FROM is used to indicate where the database should look for the desired data.
+
+***
+
+_*Weekly challenge 4*_
+_**Question 1**_
+_**A data analytics team labels its files to indicate their content, creation date, and version number. The team is using what data organization tool?**_
+* File-naming verifications
+* File-naming attributes
+* File-naming references
+* **File-naming conventions** 
+
+Correct
+The team is using file-naming conventions, which are consistent guidelines that describe the content, creation date, or version of a file.
+
+***
+
+_**Question 2**_
+_**A data analytics team uses data about data to indicate consistent naming conventions for a project. What type of data is involved in this scenario?**_
+* Big data
+* **Metadata**
+* Aggregated data
+* Long data
+
+Correct
+Metadata is data about data. Metadata practices can help analytics teams create consistent naming conventions and storage practices for their files.
+
+***
+_**Question 3**_
+_**A data analyst is working with a file from a customer satisfaction survey. The survey was sent to anyone who became a customer between April and June, 2020. Which of the following is an effective name for the file?**_
+* **NewCustomerSurvey_2020-6-20_V03**
+* Survey_Responses
+* Apr-June2020_CustSurvey_V
+* April_May_June_2020_Responses_to_New_Customer_Survey_ANALYSISDATA_928310
+
+Correct
+NewCustomerSurvey_2020-6-20_V03 is an effective file name because it is an appropriate length and references the project name, creation date, and version.
+
+***
+_**Question 4**_
+_**Data analysts use a process called encryption to organize folders into subfolders.**_
+* True
+* **False**
+
+Correct
+Data analysts use foldering to organize folders into subfolders.
+
+***
+_**Question 5**_
+_**Data analysts use archiving to copy and keep backups of important files. These backups are used if original files are lost.**_
+* True
+* **False**
+
+Correct
+Data analysts use archiving to separate current from past work. This involves moving files from completed projects to a separate location.
+
+***
+_**Question 6**_
+_**Data analysts create hierarchies to organize their folders. How are folder hierarchies structured?**_
+* **Broad topics at the top, then more specific topics below**
+* Broad topics at the left, then more specific topics at the right
+* Specific topics at the top, then more broad topics below
+* Broad topics at the right, then more specific topics at the left
+
+Correct
+Folder hierarchies are structured with broad topics at the top, then more specific topics below.
+
+***
+Question 7
+_**A data analyst wants to ensure only people on their analytics team can access, edit, and download a spreadsheet. They can use which of the following tools? Select all that apply.**_
+* **Sharing permissions**
+
+Correct
+To control who can access or edit a spreadsheet, data analysts use encryption and sharing permissions.
+
+* Templates
+* Filtering
+* **Encryption**
+
+Correct
+To control who can access or edit a spreadsheet, data analysts use encryption and sharing permissions.
+
+***
+_**Question 8**_
+_**To reduce clutter, a data analyst hides cells that contain long, complex formulas. To view the formulas again, the analyst will need to adjust the spreadsheet sharing or encryption settings.**_
+* True
+* **False**
+
+Correct
+Hidden cells can be easily unhidden using the unhide feature. Hiding does not protect data.
